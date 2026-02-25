@@ -40,7 +40,7 @@ brew install ffmpeg
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/FFmpeg-Tool.git
+git clone https://github.com/janak21/FFmpeg-Tool.git
 cd FFmpeg-Tool
 chmod +x ffmpeg-media-tool.sh
 ```
